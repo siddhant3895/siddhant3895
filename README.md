@@ -32,7 +32,7 @@ Building and maintaining software across data-intensive applications, developer 
 
 ## Open Source & Maintenance
 
-### Hall of Codes — Maintainer
+### Hall of Codes
 
 Contributing to the development and maintenance of projects within the [Hall of Codes](https://github.com/hallofcodes) ecosystem, including [DevPulse](https://github.com/hallofcodes/devpulse).
 

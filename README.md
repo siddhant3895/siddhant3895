@@ -30,7 +30,7 @@ Building and maintaining software across data-intensive applications, developer 
 
 ---
 
-## 🧩 Open Source & Maintenance
+## Open Source & Maintenance
 
 ### Hall of Codes — Maintainer
 
@@ -45,7 +45,7 @@ Built the primary interactive map experience and contributed to its visual direc
 
 ---
 
-## 🚀 Selected Projects & Research
+## Selected Projects & Research
 
 ### [District Air Scope](https://github.com/siddhant3895/district-air-scope)
 **Creator · Environmental Data Systems · React, TypeScript, FastAPI**
@@ -71,7 +71,7 @@ A PGN analysis pipeline that parses and cleans chess match histories, extracts g
 
 ---
 
-## 🛠️ Technologies & Tools
+## Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />

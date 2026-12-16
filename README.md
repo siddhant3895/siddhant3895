@@ -24,7 +24,7 @@
 
 ---
 
-**Software Engineering · Open Source · Data Systems**
+**Software Engineering - Open Source**
 
 Building and maintaining software across data-intensive applications, developer tooling, and computational research. Interested in turning complex inputs into practical systems with clear behaviour, useful outputs, and traceable data.
 

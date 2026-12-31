@@ -108,7 +108,3 @@ A PGN analysis pipeline that parses and cleans chess match histories, extracts g
   </a>
 </p>
 
-<p align="center">
-  <i>Building, maintaining, and learning through real-world projects.</i>
-</p>
-

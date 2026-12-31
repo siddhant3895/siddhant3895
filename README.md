@@ -24,13 +24,13 @@
 
 ---
 
-**Software Engineering - Open Source**
+**Open Source**
 
 Building software for operations teams at [Cadance](https://cadanceops.com/), alongside work in open source, developer tooling, and data systems.
 
 ---
 
-## Current work at Cadance
+## Current work at Cadanceops
 
 Building tools that help teams review changes, access, and operational data.
 
@@ -53,7 +53,7 @@ Contributing to the development and maintenance of projects within the [Hall of 
 ### Selected Contribution
 
 **[Worldwide Infectious Disease Surveillance Platform](https://github.com/hallofcodes/worldwide-infectious-disease-surveillance-platform)**  
-*Core Frontend Contributor*
+*Frontend Contributor*
 
 Built the primary interactive map experience and contributed to its visual direction, map interactions, tooltips, bounds handling, filtering, and related interface work.
 

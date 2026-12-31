@@ -30,7 +30,7 @@ Building software for operations teams at [Cadance](https://cadanceops.com/), al
 
 ---
 
-## Current work at Cadanceops
+## Current work at CadanceOps
 
 Building tools that help teams review changes, access, and operational data.
 

@@ -6,7 +6,7 @@
 <h1 align="center">@siddhant3895</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&pause=1000&color=ef7b45&center=true&vCenter=true&width=650&height=50&lines=Building+Reliable+Software;Maintaining+Open+Source;Developing+Data+Systems;Exploring+Computational+Research" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&pause=1000&color=ef7b45&center=true&vCenter=true&width=650&height=50&lines=Building+Tools+for+Operations+Teams;Developing+Atlassian+and+monday.com+Apps;Exploring+Data+and+Developer+Tools" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -26,7 +26,21 @@
 
 **Software Engineering - Open Source**
 
-Building and maintaining software across data-intensive applications, developer tooling, and computational research. Interested in turning complex inputs into practical systems with clear behaviour, useful outputs, and traceable data.
+Building software for operations teams at [Cadance](https://cadanceops.com/), alongside work in open source, developer tooling, and data systems.
+
+---
+
+## Current work at Cadance
+
+Building tools that help teams review changes, access, and operational data.
+
+- **[BulkOps for Confluence](https://cadanceops.com/bulkops/)** — preview and apply changes across pages.
+- **[SeatOps for Jira](https://cadanceops.com/seatops/)** — review user activity and potential license savings.
+- **[AccessOps for monday.com](https://cadanceops.com/accessops/)** — review board access and investigate column changes.
+- **[Margin Review](https://margin.cadanceops.com/)** — a pilot for reviewing MSP vendor costs against client charges.
+- **VoxTest** — a prototype for checking voice-agent bookings against calendar records.
+
+BulkOps, SeatOps, and AccessOps have been submitted for marketplace review. BillOps for Freshdesk is an early prototype undergoing development.
 
 ---
 
@@ -89,11 +103,12 @@ A PGN analysis pipeline that parses and cleans chess match histories, extracts g
 ---
 
 <p align="center">
-  <a href="https://github.com/siddhant3895">
-    <img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-ef7b45?style=for-the-badge" alt="Portfolio Coming Soon" />
+  <a href="https://cadanceops.com/">
+    <img src="https://img.shields.io/badge/Cadance-cadanceops.com-ef7b45?style=for-the-badge" alt="Cadance website" />
   </a>
 </p>
 
 <p align="center">
   <i>Building, maintaining, and learning through real-world projects.</i>
 </p>
+

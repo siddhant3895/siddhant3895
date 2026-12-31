@@ -48,7 +48,7 @@ BulkOps, SeatOps, and AccessOps have been submitted for marketplace review. Bill
 
 ### Hall of Codes
 
-Contributing to the development and maintenance of projects within the [Hall of Codes](https://github.com/hallofcodes) ecosystem, including [DevPulse](https://github.com/hallofcodes/devpulse).
+Contributing to the development and maintenance of projects within the [Hall of Codes](https://github.com/hallofcodes).
 
 ### Selected Contribution
 
